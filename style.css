@@ -1,0 +1,113 @@
+:root {
+    background-color: lemonchiffon;
+    display: contents;
+}
+
+.content {
+    display: flex;
+    justify-content: right;
+    min-height: 100vh;
+    align-items:right;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 85px;
+
+
+}
+.card{
+    width: 210px;
+    height: 210px;
+    flex-wrap: wrap;
+    justify-content: right;
+    border-radius: 3em;
+    background-color: #be8864;
+    padding: 100px;
+    margin: 50px;
+    margin-top: 70%;
+
+     .profil {
+    align-content: baseline;
+    width: 210px;
+    height: 220px;
+    justify-content: center;
+    display: flex;
+    object-fit: cover;
+    border-radius: 100%;
+    margin-bottom: 15px;
+    }
+    
+}
+.profil-name{
+color: rgb(255, 239, 216);
+font-family: sans-serif;
+font-size: 17px;
+text-align: center;
+}
+
+.profil-top {
+    text-align: center;
+    height: 400px;
+}
+
+nav ul{
+    list-style: none;
+    padding: 0;
+    justify-content: center;
+    text-decoration: none;
+    width: 100%;
+}
+
+.header{
+    color: #c38860;
+    display: flex;
+    padding: 0cap;
+}
+
+section {
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 16px;
+    padding: 12px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.nav a {
+    background: #be8864;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.nav a:hover {
+    background: #c38860;
+    color: #fff8e1;
+    transform: translateY(-2px) scale(1.05);
+}
+
+ul li {
+    margin: 0 10px;
+    list-style: none;
+    text-decoration: none;
+    font-weight: bold;
+}
+}
+    
+.footer {
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
